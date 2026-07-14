@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# Python virtual environments
+backend/venv/
+frontend/node_modules/
+
+# Build folders
+frontend/dist/
+
+# Uploaded images (optional)
+uploads/books/
+
+# OS files
+.DS_Store
+Thumbs.db
